@@ -1,1 +1,1 @@
-name_cat = 'Феликс'
+name_cat = 'Felix'
